@@ -1,0 +1,9 @@
+MODULE FILE LICENSE: lib/LICENCE
+MODULE FILE LICENSE: src/main/java/retsync/RetSyncPlugin.java
+MODULE FILE LICENSE: src/main/java/retsync/RetSyncComponent.java
+MODULE FILE LICENSE: src/main/java/retsync/RequestHandler.java
+MODULE FILE LICENSE: src/main/java/retsync/ListenerBackground.java
+MODULE FILE LICENSE: src/main/java/retsync/ClientHandler.java
+MODULE FILE LICENSE: src/main/java/retsync/LocalColorizerService.java
+MODULE FILE LICENSE: src/main/java/retsync/DebuggerDialects.java
+
